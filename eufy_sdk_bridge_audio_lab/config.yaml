@@ -1,6 +1,6 @@
 # https://developers.home-assistant.io/docs/add-ons/configuration#add-on-configuration
 name: Eufy audio lab
-version: "0.1.0"
+version: "0.2.0"
 slug: eufy_sdk_bridge_audio_lab
 description: Experimental on-demand AAC audio and video stream, isolated from the production bridge.
 url: "https://github.com/Bunzoide/ha-eufy-sdk-addon"
@@ -31,6 +31,7 @@ ports_description:
   3000/tcp: Bridge WS + HTTP control (point the eufy-sdk integration here)
   8554/tcp: RTSP
 options:
+  bridge_id: ""
   email: ""
   password: ""
   country: GB
@@ -53,6 +54,7 @@ options:
   solix_retry_base_ms: 900000
   solix_retry_max_ms: 3600000
 schema:
+  bridge_id: "str?"
   email: str
   password: password
   country: str
