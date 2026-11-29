@@ -1,6 +1,6 @@
 # https://developers.home-assistant.io/docs/add-ons/configuration#add-on-configuration
 name: Eufy audio lab
-version: "0.2.0"
+version: "0.2.1"
 slug: eufy_sdk_bridge_audio_lab
 description: Experimental on-demand AAC audio and video stream, isolated from the production bridge.
 url: "https://github.com/Bunzoide/ha-eufy-sdk-addon"
