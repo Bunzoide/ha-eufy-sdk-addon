@@ -1,8 +1,8 @@
 # https://developers.home-assistant.io/docs/add-ons/configuration#add-on-configuration
-name: Eufy audio lab
-version: "0.2.1"
+name: Eufy archive lab
+version: "0.3.0"
 slug: eufy_sdk_bridge_audio_lab
-description: Experimental on-demand AAC audio and video stream, isolated from the production bridge.
+description: Experimental stored HomeBase 2 clip access, isolated from the production bridge.
 url: "https://github.com/Bunzoide/ha-eufy-sdk-addon"
 # Supervisor pulls this prebuilt image (published by the Builder workflow on a GitHub Release).
 # Both the builder and Supervisor prepend the arch automatically, so DON'T put {arch} here —
