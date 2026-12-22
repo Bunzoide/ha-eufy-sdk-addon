@@ -1,6 +1,6 @@
 # https://developers.home-assistant.io/docs/add-ons/configuration#add-on-configuration
 name: Eufy archive lab
-version: "0.3.0"
+version: "0.3.1"
 slug: eufy_sdk_bridge_audio_lab
 description: Experimental stored HomeBase 2 clip access, isolated from the production bridge.
 url: "https://github.com/Bunzoide/ha-eufy-sdk-addon"
